@@ -1,0 +1,225 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html , body{
+    height: 100%;
+    width: 100%;
+    background-color:gray; 
+}
+
+/* .main-container{
+    background-color:gray;
+
+} */
+
+.container1{
+    background-color: white;
+    height: 190px;
+    width: 550px;
+    border: 10px solid red;
+    border-radius: 18px;
+    color: purple;
+    font-style: italic;
+    padding: 15px 15px 5px 15px;
+    box-shadow: 10px 10px 10px purple ; 
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    margin: 5px 0 5px 500px;
+    text-shadow: 1.2px 1.2px 1.2px purple;
+    line-height: 1.8;
+
+}
+
+hr{
+    border-color: white; 
+    /* height: 2px; */
+    border-style: solid;
+    width: auto;
+    margin: 8px 0;
+}
+
+.container2{
+    border: 10px solid green;
+    height: 1000px;
+    width: auto;
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    /* gap: 5px; */
+}
+
+.box1{
+    height: 300px;
+    width: 240px;
+    border: 10px solid red;
+    border-radius: 12px;
+    color: purple;
+    line-height: 2;
+    text-shadow: 1.2px 1.2px 1.2px  purple;
+    box-shadow: 10px 10px 10px purple;
+    background-color: white;
+    padding : 15px 15px 0 15px;
+    font-size: 19px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.box2{
+    
+    height: 300px;
+    width: 240px;
+    border: 10px solid red;
+    border-radius: 12px;
+    color: purple;
+    line-height: 2;
+    /* text-shadow: 2px 2px 2px purple; */
+    box-shadow: 10px 10px 10px purple;
+    background-color: white;
+    padding : 15px 15px 0 15px;
+    margin-left: 495px;
+    
+}
+
+.box3{
+    height: 300px;
+    width: 240px;
+    border: 10px solid red;
+    border-radius: 12px;
+    color: rgb(39 , 2, 82);
+    /* line-height: 2; */
+    text-shadow: 1.2px 1.2px 1.2px purple;
+    box-shadow: 10px 10px 10px purple;
+    background-color: white;
+    padding : 15px 15px 0 15px;
+    font-size: 24.5px;
+    font-weight: bolder;
+}
+
+.box4{
+    height: 300px;
+    width: 240px;
+    border: 10px solid red;
+    border-radius: 12px;
+    color: rgb(39, 2, 82);
+    /* line-height: 2; */
+    text-shadow: 1.2px 1.2px 1.2px purple;
+    box-shadow: 10px 10px 10px purple;
+    background-color: white;
+    padding : 15px 15px 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 495px;
+}
+
+.box4 h3{
+    text-align: center;
+}
+
+.box4 button{
+    background-color: red;
+    border-radius: 10px;
+    padding: 0 3px;
+    font-weight: bold;
+    margin-left: 50px;
+}
+
+
+.container3{
+    background-color: green;
+    height: 680px;
+    width: 950px;
+    display: grid;
+    grid-template-columns:repeat(2, 350px);
+    gap: 30px;
+    border: 10px solid purple;
+    margin: 10px 0 10px 280px;
+
+}
+.container3 h2{
+    text-align: center;   
+     /* grid-column: span 2;    */
+    margin-top: 10px;
+    font-size: 28px;
+}
+
+
+
+.div1{
+    background-color: yellow;
+    height: 300px;
+    width: 430px;
+    font-style: italic;
+    font-size: 16px;
+    font-weight:900;
+    margin: 20px 0 0 12px;
+    line-height: 1.8;
+    padding: 40px;
+    text-align: center;
+    
+    
+}
+.div1 h3{
+    text-align: center;
+}
+
+.div2{
+    background-color: yellow;
+    height: 300px;
+    width: 430px;
+    font-style: italic;
+    font-size: 16px;
+    font-weight:900;
+    margin: 20px 0 0 100px;
+    line-height: 1.8;
+    padding: 40px;
+    text-align: center;
+    
+    
+}
+.div2 h3{
+    text-align: center;
+}
+
+.div3{
+    background-color: yellow;
+    height: 200px;
+    width: 930px;
+    font-style: italic;
+    font-size: 16px;
+    font-weight:900;
+    padding: 5px 10px 0 40px ;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    text-align: center;
+    
+    
+}
+.div3 h3{
+    text-align: center;
+}
+
+.stickyDiv{
+   position: fixed;     
+    bottom: 50px;        
+    left: 50%;          
+    transform: translateX(-50%); 
+    background-color: green;
+    border: 10px solid red;
+    border-radius: 12px;
+    box-shadow: 10px 10px 10px purple;
+    height: 100px;
+    width: 500px;
+    padding: 30px;
+    font-weight: bolder;
+    font-size: 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
